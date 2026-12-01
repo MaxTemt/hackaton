@@ -1,0 +1,337 @@
+{
+ "_comment": "Синтетические документы в промежуточных статусах, добавленные по рекомендации ТЗ (FR-5), чтобы прогноз можно было показать на фактах. Отключаются MOCK_EXTRA_DOCS=0.",
+ "documents": {
+  "2000000031": [
+   {
+    "id": 20095301,
+    "attributes": [
+     {
+      "enumName": "PAYMENT_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_UNP",
+      "value": "756118861"
+     },
+     {
+      "enumName": "CONTRAGENT_BANK_NAME",
+      "value": "ОАО 'СБЕР БАНК' Г.МИНСК"
+     },
+     {
+      "enumName": "PAYMENT_PURPOSE",
+      "value": "Оплата по договору № 7 от 01.12.2026 за комплектующие"
+     },
+     {
+      "enumName": "PAYMENT_URGENCY",
+      "value": "21"
+     },
+     {
+      "enumName": "CHARGES_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_DATE",
+      "value": "03.12.2026"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_NUMBER",
+      "value": "2026121"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_ACCOUNT",
+      "value": "BY02BPSB30121961417139450010"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_CURRENCY_CODE",
+      "value": "933"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT",
+      "value": "ООО Омега"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_IDENTIFICATION_NUMBER",
+      "value": "200000112"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_ACCOUNT",
+      "value": "BY45BPSB30121962750139440000"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_BIC",
+      "value": "BPSBBY2X"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_COUNTRY_CODE",
+      "value": "112"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_AMOUNT",
+      "value": "12000.00"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DATE_RECEIVED",
+      "value": "01.12.2026 09:12:40"
+     }
+    ],
+    "docType": "PAYDOCBY",
+    "status": {
+     "id": 17020,
+     "name": "Принят банком",
+     "businessDescription": null,
+     "iconName": "InProgress",
+     "statusColor": "#2B7DE9"
+    },
+    "customerCreatorId": 30700047,
+    "postClientCreatorId": 2000000031,
+    "serviceType": "MOBILE_CLIENT",
+    "isFavorite": false
+   },
+   {
+    "id": 20095302,
+    "attributes": [
+     {
+      "enumName": "PAYMENT_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_UNP",
+      "value": "756118861"
+     },
+     {
+      "enumName": "CONTRAGENT_BANK_NAME",
+      "value": "ОАО 'СБЕР БАНК' Г.МИНСК"
+     },
+     {
+      "enumName": "PAYMENT_PURPOSE",
+      "value": "Оплата по счёту № 45 от 28.11.2026"
+     },
+     {
+      "enumName": "PAYMENT_URGENCY",
+      "value": "21"
+     },
+     {
+      "enumName": "CHARGES_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_DATE",
+      "value": "10.12.2026"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_NUMBER",
+      "value": "2026122"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_ACCOUNT",
+      "value": "BY03BPSB30121626386539330020"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_CURRENCY_CODE",
+      "value": "933"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT",
+      "value": "ООО Ультра"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_IDENTIFICATION_NUMBER",
+      "value": "200000113"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_ACCOUNT",
+      "value": "BY93BPSB30121962750139450000"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_BIC",
+      "value": "BPSBBY2X"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_COUNTRY_CODE",
+      "value": "112"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_AMOUNT",
+      "value": "8000.00"
+     }
+    ],
+    "docType": "PAYDOCBY",
+    "status": {
+     "id": 17010,
+     "name": "Готов к подписанию",
+     "businessDescription": null,
+     "iconName": "InProgress",
+     "statusColor": "#F5A623"
+    },
+    "customerCreatorId": 30700047,
+    "postClientCreatorId": 2000000031,
+    "serviceType": "MOBILE_CLIENT",
+    "isFavorite": false
+   },
+   {
+    "id": 20095303,
+    "attributes": [
+     {
+      "enumName": "PAYMENT_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_UNP",
+      "value": "756118861"
+     },
+     {
+      "enumName": "CONTRAGENT_BANK_NAME",
+      "value": "ОАО 'СБЕР БАНК' Г.МИНСК"
+     },
+     {
+      "enumName": "PAYMENT_PURPOSE",
+      "value": "Предоплата по договору № 7"
+     },
+     {
+      "enumName": "PAYMENT_URGENCY",
+      "value": "21"
+     },
+     {
+      "enumName": "CHARGES_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_DATE",
+      "value": "15.12.2026"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_NUMBER",
+      "value": "2026123"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_ACCOUNT",
+      "value": "BY02BPSB30121862114563130010"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_CURRENCY_CODE",
+      "value": "933"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT",
+      "value": "ООО Омега"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_IDENTIFICATION_NUMBER",
+      "value": "200000112"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_ACCOUNT",
+      "value": "BY45BPSB30121962750139440000"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_BIC",
+      "value": "BPSBBY2X"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_COUNTRY_CODE",
+      "value": "112"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_AMOUNT",
+      "value": "3500.00"
+     }
+    ],
+    "docType": "PAYDOCBY",
+    "status": {
+     "id": 17001,
+     "name": "Черновик",
+     "businessDescription": null,
+     "iconName": "Warning",
+     "statusColor": "#9B9B9B"
+    },
+    "customerCreatorId": 30700047,
+    "postClientCreatorId": 2000000031,
+    "serviceType": "MOBILE_CLIENT",
+    "isFavorite": false
+   }
+  ],
+  "2000000032": [
+   {
+    "id": 20095304,
+    "attributes": [
+     {
+      "enumName": "PAYMENT_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_UNP",
+      "value": "873087569"
+     },
+     {
+      "enumName": "CONTRAGENT_BANK_NAME",
+      "value": "ОАО 'СБЕР БАНК' Г.МИНСК"
+     },
+     {
+      "enumName": "PAYMENT_PURPOSE",
+      "value": "Оплата по договору № 3 от 02.11.2026 за услуги"
+     },
+     {
+      "enumName": "PAYMENT_URGENCY",
+      "value": "21"
+     },
+     {
+      "enumName": "CHARGES_TYPE",
+      "value": "1"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_DATE",
+      "value": "05.12.2026"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_DOC_NUMBER",
+      "value": "2026121"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_ACCOUNT",
+      "value": "BY02BPSB30121962223439330121"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CUSTOMER_CURRENCY_CODE",
+      "value": "933"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT",
+      "value": "ООО Фобос"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_IDENTIFICATION_NUMBER",
+      "value": "200000114"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_ACCOUNT",
+      "value": "BY44BPSB30121962750139460000"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_BIC",
+      "value": "BPSBBY2X"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_CONTRAGENT_BANK_COUNTRY_CODE",
+      "value": "112"
+     },
+     {
+      "enumName": "COMMON_COLUMNS_AMOUNT",
+      "value": "1500.00"
+     }
+    ],
+    "docType": "PAYDOCBY",
+    "status": {
+     "id": 17010,
+     "name": "Готов к подписанию",
+     "businessDescription": null,
+     "iconName": "InProgress",
+     "statusColor": "#F5A623"
+    },
+    "customerCreatorId": 30700047,
+    "postClientCreatorId": 2000000032,
+    "serviceType": "MOBILE_CLIENT",
+    "isFavorite": false
+   }
+  ]
+ }
+}
