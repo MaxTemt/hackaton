@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "ПУЛЬС Бизнес",
+    "slug": "pulse-business",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "by.pulse.business",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Микрофон нужен для голосовых запросов к AI-помощнику"
+      }
+    },
+    "android": {
+      "package": "by.pulse.business",
+      "permissions": ["RECORD_AUDIO"]
+    },
+    "plugins": [
+      ["expo-audio", { "microphonePermission": "Микрофон нужен для голосовых запросов к AI-помощнику" }]
+    ]
+  }
+}
