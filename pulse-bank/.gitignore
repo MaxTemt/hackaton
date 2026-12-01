@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.expo/
+dist/
+logs/*.jsonl
+*.log
